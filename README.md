@@ -1,5 +1,9 @@
 # Mapping AMD Radeon displays to framebuffers in macOS
 
+> **Original work and credits**
+>
+> **Apple** provides `ioreg`, which supplies the registry data used in this report. **Acidanthera** maintains [WhateverGreen](https://github.com/acidanthera/WhateverGreen). The [Bash report](./radeon-ports.sh) is a separate diagnostic example for this guide.
+
 This guide explains how to identify which physical port (Framebuffer) on your AMD graphics card each display is using in macOS, what connector type is currently assigned to it, and what hexadecimal value it needs to be configured properly (for example, in OpenCore / WhateverGreen).
 
 ---
