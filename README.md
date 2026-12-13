@@ -51,7 +51,13 @@ In this sample, `@2` reports HDMI and `@3` reports DisplayPort. Disconnect one m
 
 ## 4. Print a connector summary
 
-Run this script with Bash. It checks the six example node names and prints the first display ID found per node. A missing ID can also mean the display uses a different naming scheme.
+Open [radeon-ports.sh](./radeon-ports.sh), download the raw file and run it from its folder in Terminal. The script reads IORegistry without modifying your configuration or requiring administrator privileges.
+
+```bash
+bash radeon-ports.sh
+```
+
+**Reading the output** — It checks the six example node names and prints the first display ID found per node. A missing ID can also mean the display uses a different naming scheme.
 
 ```bash
 #!/bin/bash
