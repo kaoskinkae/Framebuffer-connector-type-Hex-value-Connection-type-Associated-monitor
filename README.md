@@ -10,6 +10,12 @@ This guide explains how to identify which physical port (Framebuffer) on your AM
 
 ---
 
+## Upstream releases · 2026-12-13
+
+[acidanthera/WhateverGreen 1.7.1](https://github.com/acidanthera/WhateverGreen/releases/tag/1.7.1) is the graphics plugin reference. The connector report itself only reads IORegistry and does not require this download.
+
+[Verified package names, authors and checksums](https://github.com/kaoskinkae/kaoskinkae/blob/main/KEXTS.md)
+
 ## 1. Quick Diagnostic Command
 
 Run this command in **Terminal** to list the active Framebuffers (`@0` to `@5`), their current connector type, and the identifier of the connected display:
