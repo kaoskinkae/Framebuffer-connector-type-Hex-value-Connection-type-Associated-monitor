@@ -4,6 +4,8 @@
 >
 > **Apple** provides `ioreg`, which supplies the registry data used in this report. **Acidanthera** maintains [WhateverGreen](https://github.com/acidanthera/WhateverGreen). The [Bash report](./radeon-ports.sh) is a separate diagnostic example for this guide.
 
+[![focus · AMD Radeon](https://img.shields.io/badge/focus-AMD%20Radeon-166b72?style=flat)](https://github.com/kaoskinkae/Framebuffer-connector-type-Hex-value-Connection-type-Associated-monitor#readme)
+
 This guide explains how to identify which physical port (Framebuffer) on your AMD graphics card each display is using in macOS, what connector type is currently assigned to it, and what hexadecimal value it needs to be configured properly (for example, in OpenCore / WhateverGreen).
 
 ---
