@@ -86,3 +86,5 @@ done
 ```
 
 If only the header appears, inspect `ioreg -l | grep RadeonFramebuffer` and adapt the node names or index range to your GPU.
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
